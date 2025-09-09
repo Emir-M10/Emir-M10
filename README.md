@@ -1,2 +1,2 @@
 # About Me
-I am Melih and study computer science in Germany.
+I'm Melih and study computer science in Germany.
